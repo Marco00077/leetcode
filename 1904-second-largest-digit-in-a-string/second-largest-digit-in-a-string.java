@@ -1,7 +1,6 @@
 class Solution {
     public int secondHighest(String s) {
-        int secondLargest = -1;
-        int largest = -1;
+        int secondLargest = -1, largest = -1;
 
         for(char ch : s.toCharArray()){
             if(Character.isDigit(ch)){
